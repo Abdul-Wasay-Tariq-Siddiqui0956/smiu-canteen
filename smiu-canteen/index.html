@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en" data-bs-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b3d2e">
+  <meta name="description" content="Order fresh meals, snacks and drinks from the SMIU campus canteen.">
+  <title>SMIU Canteen | Campus Food, Made Easy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg sticky-top site-nav" aria-label="Main navigation">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="#top" aria-label="SMIU Canteen home">
+        <img src="assets/smiu-logo.png" alt="Sindh Madressatul Islam University logo" class="brand-logo">
+        <span class="brand-copy"><strong>SMIU <span>CANTEEN</span></strong><small>Campus food, made easy</small></span>
+      </a>
+      <div class="navbar-mobile-actions d-flex align-items-center gap-2">
+        <button id="navbarThemeToggle" class="theme-toggle navbar-theme-toggle" type="button" aria-label="Switch to dark theme" title="Switch to dark theme">☾</button>
+        <button id="mainNavToggle" class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+      </div>
+      <div class="offcanvas offcanvas-end navbar-collapse" id="mainNav" tabindex="-1" aria-labelledby="mainNavLabel" data-bs-backdrop="true" data-bs-keyboard="true">
+        <div class="offcanvas-header">
+          <h2 class="offcanvas-title" id="mainNavLabel">SMIU CANTEEN</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close navigation"></button>
+        </div>
+        <div class="offcanvas-body">
+          <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link active" href="#top">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="#menu">Our Menu</a></li>
+            <li class="nav-item"><a class="nav-link" href="#how">How It Works</a></li>
+            <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          </ul>
+          <div class="nav-actions d-flex align-items-center gap-2 pb-3 pb-lg-0">
+            <button id="themeToggle" class="theme-toggle" type="button" aria-label="Switch colour theme" title="Switch colour theme">☾</button>
+            <button class="btn cart-nav-btn position-relative" type="button" data-bs-toggle="offcanvas" data-bs-target="#cartPanel" aria-controls="cartPanel"><span aria-hidden="true">🛒</span> My Cart <span id="cartBadge" class="cart-count">0</span></button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <header id="top" class="hero-section">
+    <div class="hero-glow hero-glow-one"></div><div class="hero-glow hero-glow-two"></div>
+    <div class="container hero-content">
+      <div class="row align-items-center g-5">
+        <div class="col-lg-6">
+          <div class="eyebrow"><span></span> GOOD FOOD. GREAT CAMPUS DAYS.</div>
+          <h1>Your campus break,<br><em>made delicious.</em></h1>
+          <p class="hero-lead">Freshly prepared favourites, quick bites and refreshing drinks — order ahead and spend less time waiting.</p>
+          <div class="d-flex flex-wrap gap-3 hero-buttons"><a href="#menu" class="btn btn-hero-primary">Explore the menu <span>→</span></a><button id="specialBtn" class="btn btn-hero-ghost" type="button">Today's special <span>✦</span></button></div>
+          <div id="specialBox" class="special-box mt-3" style="display:none"><strong>✦ Today's Special</strong><span>Chicken Biryani + Cold Drink — a campus favourite!</span></div>
+          <div class="hero-trust"><div class="trust-avatars"><span>🍛</span><span>🥤</span><span>🥪</span></div><div><strong>Made for your campus routine</strong><small>Good food, friendly service</small></div></div>
+        </div>
+        <div class="col-lg-6"><div class="hero-visual"><div class="hero-photo"><img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=1100&q=85" alt="Freshly prepared delicious meal" fetchpriority="high"></div><div class="floating-note note-top"><span>✦</span><div><strong>Fresh & tasty</strong><small>Prepared with care</small></div></div><div class="floating-note note-bottom"><span>⏱</span><div><strong>Easy ordering</strong><small>Skip the queue</small></div></div><div class="hero-stamp">SMIU<br><small>FOOD SPOT</small></div></div></div>
+      </div>
+    </div>
+    <div class="hero-bottom-line"></div>
+  </header>
+
+  <div class="container feature-ribbon"><div class="feature-item"><span>🥗</span><div><strong>Fresh choices</strong><small>Every campus day</small></div></div><div class="feature-item"><span>⚡</span><div><strong>Quick ordering</strong><small>Simple and convenient</small></div></div><div class="feature-item"><span>💚</span><div><strong>Student friendly</strong><small>Everyday favourites</small></div></div></div>
+
+  <main>
+    <section id="menu" class="menu-section section-pad">
+      <div class="container">
+        <div class="section-heading text-center"><span class="section-kicker">MADE FOR YOUR CRAVINGS</span><h2>Find your <em>favourite.</em></h2><p>From satisfying meals to little treats, there's something for every break.</p></div>
+        <div class="menu-toolbar row g-3 align-items-center mb-4">
+          <div class="col-12 col-md-5"><label class="visually-hidden" for="searchInput">Search menu</label><div class="search-wrap"><span>⌕</span><input type="search" id="searchInput" class="form-control" placeholder="Search for biryani, chai, snacks..."></div></div>
+          <div class="col-8 col-md-4"><label class="visually-hidden" for="sortSelect">Sort menu</label><select id="sortSelect" class="form-select"><option value="default">Sort: Recommended</option><option value="low">Price: Low to High</option><option value="high">Price: High to Low</option><option value="name">Name: A to Z</option></select></div>
+          <div class="col-4 col-md-3 text-end"><span id="resultCount" class="result-count"></span></div>
+        </div>
+        <div id="categoryButtons" class="category-pills d-flex flex-wrap justify-content-center gap-2 mb-4">
+          <button class="filter-btn active" data-category="all">All items</button><button class="filter-btn" data-category="Meals">Meals</button><button class="filter-btn" data-category="Snacks">Snacks</button><button class="filter-btn" data-category="Drinks">Drinks</button><button class="filter-btn" data-category="Desserts">Desserts</button>
+        </div>
+        <div id="menuGrid" class="row g-4"></div>
+        <p id="noResults" class="text-center text-muted fs-5 mt-4" style="display:none">No items found. Try another search.</p>
+      </div>
+    </section>
+
+    <section id="how" class="how-section section-pad"><div class="container"><div class="section-heading text-center"><span class="section-kicker">A FEW SIMPLE STEPS</span><h2>Good food, <em>no hassle.</em></h2><p>Your next favourite meal is just a few clicks away.</p></div><div class="row g-4 steps-row"><div class="col-md-4"><article class="step-card"><div class="step-number">01</div><div class="step-emoji">🔎</div><h3>Explore the menu</h3><p>Browse meals, snacks, drinks and desserts. Search or filter to find what you're craving.</p></article></div><div class="col-md-4"><article class="step-card"><div class="step-number">02</div><div class="step-emoji">🛍️</div><h3>Build your order</h3><p>Add your favourites to the cart, adjust quantities and see your total update instantly.</p></article></div><div class="col-md-4"><article class="step-card"><div class="step-number">03</div><div class="step-emoji">🍽️</div><h3>Collect & enjoy</h3><p>Submit your order details and collect your food from the campus canteen counter.</p></article></div></div></div></section>
+
+    <section id="about" class="about-section section-pad"><div class="container"><div class="row align-items-center g-5"><div class="col-lg-5"><div class="about-art"><div class="about-art-inner"><span>SMIU</span><strong>Campus<br>community.<br>Shared meals.</strong><small>GOOD FOOD BRINGS US TOGETHER</small></div><div class="about-orbit orbit-one"></div><div class="about-orbit orbit-two"></div></div></div><div class="col-lg-7"><span class="section-kicker">A LITTLE ABOUT US</span><h2>Made for the <em>SMIU family.</em></h2><p class="about-copy">The SMIU Canteen is your campus stop for everyday meals, quick snacks and refreshing drinks. This online menu makes it easier to explore the available choices and prepare your order before heading to the counter.</p><div class="about-points"><div><span>✓</span> A menu for every kind of break</div><div><span>✓</span> Simple, convenient ordering</div><div><span>✓</span> Built around campus life</div></div><a href="#menu" class="btn btn-about">See what's cooking <span>→</span></a></div></div></div></section>
+
+    <section class="cta-section"><div class="container"><div class="cta-inner"><div><span class="section-kicker">YOUR NEXT BREAK STARTS HERE</span><h2>Hungry? Let's fix that.</h2><p>Explore the menu and find something delicious for your day.</p></div><a href="#menu" class="btn btn-cta">Order from the menu <span>→</span></a></div></div></section>
+  </main>
+
+  <footer id="contact" class="site-footer"><div class="container"><div class="row g-5 footer-main"><div class="col-lg-5"><a class="footer-brand d-inline-flex align-items-center gap-3" href="#top"><img src="assets/smiu-logo.png" alt="SMIU logo"><span><strong>SMIU CANTEEN</strong><small>Campus food, made easy</small></span></a><p class="footer-about">A convenient way to explore campus meals, snacks and drinks at Sindh Madressatul Islam University, Karachi.</p></div><div class="col-6 col-lg-2"><h3>Explore</h3><a href="#top">Home</a><a href="#menu">Our Menu</a><a href="#how">How it works</a><a href="#about">About us</a></div><div class="col-6 col-lg-2"><h3>Categories</h3><a href="#menu" data-footer-category="Meals">Meals</a><a href="#menu" data-footer-category="Snacks">Snacks</a><a href="#menu" data-footer-category="Drinks">Drinks</a><a href="#menu" data-footer-category="Desserts">Desserts</a></div><div class="col-lg-3"><h3>Visit the canteen</h3><p class="footer-contact"><span>⌖</span> Sindh Madressatul Islam University<br>Karachi, Pakistan</p><p class="footer-contact"><span>◷</span> Monday – Saturday<br>8:00 AM – 5:00 PM</p><a class="footer-map" id="mapLink" href="https://www.google.com/maps/search/?api=1&query=SMIU+Karachi" target="_blank" rel="noopener">Find us on map ↗</a></div></div><div class="footer-bottom"><span>© 2026 SMIU Canteen. All rights reserved.</span><span>Made for the SMIU campus community <b>♥</b></span></div></div></footer>
+
+  <div class="offcanvas offcanvas-end cart-drawer" tabindex="-1" id="cartPanel" aria-labelledby="cartTitle"><div class="offcanvas-header"><div><span class="section-kicker">READY WHEN YOU ARE</span><h5 class="offcanvas-title" id="cartTitle">Your cart 🛒</h5></div><button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button></div><div class="offcanvas-body d-flex flex-column"><p id="cartEmpty" class="cart-empty text-center my-4">🛍️<strong>Your cart is waiting</strong><span>Add something delicious from the menu.</span></p><ul id="cartItems" class="list-group list-group-flush mb-3"></ul><div class="mt-auto cart-checkout"><div class="d-flex justify-content-between fs-5 fw-bold"><span>Subtotal</span><span id="cartTotal">Rs. 0</span></div><small class="text-muted">Final payment is made at the canteen counter.</small><div class="d-grid gap-2 mt-3"><button id="checkoutBtn" class="btn btn-checkout" type="button" data-bs-toggle="modal" data-bs-target="#checkoutModal">Continue to checkout →</button><button id="clearCartBtn" class="btn btn-clear" type="button">Clear cart</button></div></div></div></div>
+
+  <div class="modal fade" id="checkoutModal" tabindex="-1" aria-labelledby="checkoutTitle" aria-hidden="true"><div class="modal-dialog modal-dialog-centered"><div class="modal-content checkout-modal"><div class="modal-header"><div><span class="section-kicker">ONE LAST STEP</span><h5 class="modal-title" id="checkoutTitle">Confirm your order</h5></div><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button></div><form id="checkoutForm" novalidate><div class="modal-body"><div class="checkout-total"><span>Order total</span><strong id="modalTotal">Rs. 0</strong></div><div class="mb-3"><label for="fullName" class="form-label">Your name</label><input type="text" id="fullName" class="form-control" placeholder="Enter your full name" required autocomplete="name"><div class="invalid-feedback" id="nameError"></div></div><div class="mb-3"><label for="email" class="form-label">Email address</label><input type="email" id="email" class="form-control" placeholder="you@example.com" required autocomplete="email"><div class="invalid-feedback" id="emailError"></div></div><div class="mb-3"><label for="phone" class="form-label">Phone number</label><input type="tel" id="phone" class="form-control" placeholder="03XX XXXXXXX" required autocomplete="tel"><div class="invalid-feedback" id="phoneError"></div></div><div id="formMessage" class="alert alert-danger py-2 mb-0" style="display:none"></div><p class="checkout-note">This is a front-end demo. Your order is displayed as a confirmation; it is not sent to a live canteen system.</p></div><div class="modal-footer"><button type="button" class="btn btn-light" data-bs-dismiss="modal">Back</button><button type="submit" class="btn btn-checkout">Place order</button></div></form></div></div></div>
+
+  <div class="toast-container position-fixed bottom-0 end-0 p-3"><div id="cartToast" class="toast" role="status" aria-live="polite" aria-atomic="true"><div class="toast-body">✓ Added to your cart</div></div></div>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script><script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script><script src="js/script.js"></script>
+</body>
+</html>
